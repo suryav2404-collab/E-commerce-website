@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--------------FLAT ICON-------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/font/flaticon.css">
+    <!--------------SWIPER CSS-------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!--------------CSS-------------------------->
+    <link rel="stylesheet" href="assests/style/style.css">
+    <!--------------fontawasome-------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!--------------bootstarp-------------------------->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
+
+    <title>E-commerce</title>
+</head>
+
+<body>
+    <!--------------HEADER-------------------------->
+    <header class="header">
+        <div class="header__top">
+            <div class="header__container ">
+                <div class="header__contact">
+                    <span>(+91)-9655931689</span>
+
+                    <span>our location</span>
+                </div>
+                <p class="header__alert-news">Super Value Deals -Save more coupons</p>
+
+                <a href="login-register.html" class="header__top-action">Log In/Sign Up</a>
+            </div>
+        </div>
+
+
+        <nav class="nav">
+            <a href="index.html" class="navlogo">
+                <img src="assests/img/logo.png" alt="" class="navlogoimg">
+            </a>
+            <div class="navmenu" id="navmenu">
+                <ul class="navlist">
+                    <li class="navitem">
+                        <a href="/index.html" class="navlink active-link">HOME</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="shop.html" class="navlink">Shop</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="accounts.html" class="navlink">My Accounts</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="compare.html" class="navlink">Compare</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="login-register.html" class="navlink">Login</a>
+                    </li>
+                </ul>
+
+                <div class="headersearch">
+                    <input type="text" placeholder="search for products.." class="forminput">
+                    <button class="searchbtn">
+                        <img src="/assests/img/bx-search.svg" alt="">
+                    </button>
+                </div>
+            </div>
+            <div class="headeruseraction">
+                <a href="wishlist.html" class="headeractionbtn">
+                    <img src="/assests/img/bx-heart.svg" alt="">
+                    <span class="count">3</span>
+                </a>
+                <a href="cart.html" class="headeractionbtn">
+                    <img src="/assests/img/bx-cart-add.svg" alt="">
+                    <span class="count">3</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+        <section class="homesectionlg">
+            <div class="homecontainer containergrid">
+                <div class="homecontent">
+                    <span class="homesubtitle">Hot Promotion</span>
+                    <h1 class="hometitle">Grocery Trending <span> New Products!</span>
+                    </h1>
+                    <p class="homedescription">savemorewithcoupons&upto20%off</p>
+                    <a href="shop.html" class="btn">Shop Now</a>
+                </div>
+                <img src="/assests/img/bg1.jpg" alt="" class="homeimg">
+            </div>
+        </section>
+
+        <!-----------------CATEGORIES SECTION START------------------------>
+        <section class="categories container section">
+            <h3 class="sectiontitle"><span>Popular</span> Categories</h3>
+
+
+            <div class="categories-container swiper">
+                <div class="swiper-wrapper">
+                    <a href="shop.html" class="itemcategory swiper-slide">
+                        <img src="assests/img/category1.jpg" alt="" class="categoryimg">
+                        <h3 class="categorytitle">Cleaning</h3>
+                    </a>
+                    <a href="shop.html" class="itemcategory swiper-slide">
+                        <img src="assests/img/category2.jpg" alt="" class="categoryimg">
+                        <h3 class="categorytitle">Baby Products</h3>
+                    </a>
+                    <a href="shop.html" class="itemcategory swiper-slide">
+                        <img src="assests/img/category3.jpg" alt="" class="categoryimg">
+                        <h3 class="categorytitle">Oral Care</h3>
+                    </a>
+                    <a href="shop.html" class="itemcategory swiper-slide">
+                        <img src="assests/img/category4.jpg" alt="" class="categoryimg">
+                        <h3 class="categorytitle">Snacks</h3>
+                    </a>
+                    <a href="shop.html" class="itemcategory swiper-slide">
+                        <img src="assests/img/category5.jpg" alt="" class="categoryimg">
+                        <h3 class="categorytitle">Skincare</h3>
+                    </a>
+                    <a href="shop.html" class="itemcategory swiper-slide">
+                        <img src="assests/img/category6.jpg" alt="" class="categoryimg">
+                        <h3 class="categorytitle">Easy Cooks</h3>
+                    </a>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+
+        </section>
+        <!-----------------CATEGORIES SECTION END------------------------>
+
+
+        <!-----------------PRODUCTS SECTION START------------------------>
+        <section class="products">
+            <div class="tabbtns">
+                <span class="tabbtn activetab" content data-target="#featured">
+                    Featured</span>
+                <span class="tabbtn" data-target="#popular">
+                    Popular</span>
+                <span class="tabbtn" data-target="#newadded">New Added</span>
+            </div>
+            <div class="tabitems">
+                <div class="tabitem" active-tab content id="featured">
+                    <div class="productcontainer ">
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/snacks.webp " alt="Product Image Hover"
+                                        class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-pink">Hot</div>
+
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Moong Dal</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$25</span>
+                                    <span class="oldprice">$30</span>
+                                </div>
+                                <a href="#" class="actionbtn  cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/snacks1.webp" alt="Product Image Hover"
+                                        class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/snacks.webp" alt="Product Image Hover"
+                                        class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productitem">
+                            <div class="productbanner">
+                                <a href="details.html" class="productimage">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                    <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                                </a>
+                                <div class="productaction">
+                                    <a href="#" class="actionbtn" aria-label="Quick View">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </a>
+                                    <a href="#" class="actionbtn" aria-label="Compare">
+                                        <i class="fa-solid fa-shuffle"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="productbadge light-green">New</div>
+                            <div class="productcontent">
+                                <span class="productcategory">Snacks</span>
+                                <a href="details.html" class="href">
+                                    <h3 class="productdetail">Haldiram's Bhujia</h3>
+                                </a>
+                                <div class="productrating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="productprice">
+                                    <span class="newprice">$20</span>
+                                    <span class="oldprice">$25</span>
+                                </div>
+                                <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-----------------DEALS SECTION START------------------------>
+        <section class="dealsection">
+            <div class="dealcontainer container grid">
+                <div class="dealitem">
+                    <div class="dealgroup">
+                        <h3 class="dealbrand">Deal of the Day</h3>
+                        <span class="dealcategory">Limited quantities</span>
+                    </div>
+                    <h4 class="dealtitle">Summer Collection</h4>
+                    <div class="dealprice flex">
+                        <span class="newprice">₹250</span>
+                        <span class="oldprice">₹300</span>
+                    </div>
+                    <div class="dealsgroup">
+                        <p class="dealcountdowntext">Hurry Up! Offer Ends In:</p>
+                        <div class="countdown">
+                            <div class="countdownamount">
+                                <p class="countdownperiod">02</p>
+                                <span class="unit">Days</span>
+                            </div>
+                            <div class="countdownamount">
+                                <p class="countdownperiod">22</p>
+                                <span class="unit">Hours</span>
+                            </div>
+                            <div class="countdownamount">
+                                <p class="countdownperiod">12</p>
+                                <span class="unit">Mins</span>
+                            </div>
+                            <div class="countdownamount">
+                                <p class="countdownperiod">22</p>
+                                <span class="unit">Secs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dealbtn">
+                        <a href="details.html" class="btn btn--md">Shop Now</a>
+                    </div>
+                </div>
+                <div class="dealitem">
+                    <div class="dealgroup">
+                        <h3 class="dealbrand">Grocery products</h3>
+                        <span class="dealcategory">Biscuits & Snacks</span>
+                    </div>
+                    <h4 class="dealtitle">Try something new on vacation</h4>
+                    <div class="dealprice flex">
+                        <span class="newprice">₹200</span>
+                        <span class="oldprice">₹500</span>
+                    </div>
+                    <div class="dealsgroup">
+                        <p class="dealcountdowntext">Hurry Up! Offer Ends In:</p>
+                        <div class="countdown">
+                            <div class="countdownamount">
+                                <p class="countdownperiod">05</p>
+                                <span class="unit">Days</span>
+                            </div>
+                            <div class="countdownamount">
+                                <p class="countdownperiod">20</p>
+                                <span class="unit">Hours</span>
+                            </div>
+                            <div class="countdownamount">
+                                <p class="countdownperiod">30</p>
+                                <span class="unit">Mins</span>
+                            </div>
+                            <div class="countdownamount">
+                                <p class="countdownperiod">10</p>
+                                <span class="unit">Secs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dealbtn">
+                        <a href="details.html" class="btn btnmd">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-----------------DEALS SECTION END------------------------>
+
+
+
+        <!-----------------NEW  ARRIVAL START------------------------>
+
+        <section class="newarrival container section">
+            <h3 class="sectiontitle"><span>New</span>Arrivals</h3>
+
+
+            <div class="new-container swiper">
+                <div class="swiper-wrapper">
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/snacks.webp " alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-pink">Hot</div>
+
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Moong Dal</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$25</span>
+                                <span class="oldprice">$30</span>
+                            </div>
+                            <a href="#" class="actionbtn  cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/snacks1.webp" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/snacks.webp" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productitem swiper-slide">
+                        <div class="productbanner">
+                            <a href="details.html" class="productimage">
+                                <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                                <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                            </a>
+                            <div class="productaction">
+                                <a href="#" class="actionbtn" aria-label="Quick View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                    <i class="fas fa-heart"></i>
+                                </a>
+                                <a href="#" class="actionbtn" aria-label="Compare">
+                                    <i class="fa-solid fa-shuffle"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="productbadge light-green">New</div>
+                        <div class="productcontent">
+                            <span class="productcategory">Snacks</span>
+                            <a href="details.html" class="href">
+                                <h3 class="productdetail">Haldiram's Bhujia</h3>
+                            </a>
+                            <div class="productrating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="productprice">
+                                <span class="newprice">$20</span>
+                                <span class="oldprice">$25</span>
+                            </div>
+                            <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                                <i class="fas fa-shopping-bag"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+        </section>
+        <!-----------------NEW  ARRIVAL END------------------------>
+
+        <!-----------------SHOWCASE START------------------------>
+        <section class="showcasesection">
+            <div class="showcasecontainer container grid">
+                <div class="showcasewrapper">
+                    <h3 class="sectiontitle">Hot Releases</h3>
+
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/hotproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">Biscuits cookies</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹100</span>
+                                <span class="oldprice">₹120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/hotproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle"> Cookies</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹130</span>
+                                <span class="oldprice">₹150</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/hotproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">Sugar cokkies</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">200</span>
+                                <span class="oldprice">₹210</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="showcasewrapper">
+                    <h3 class="sectiontitle">Deals & Outlet</h3>
+
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">Red Label Tea </h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹250</span>
+                                <span class="oldprice">₹280</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">Red Label Tea </h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹100</span>
+                                <span class="oldprice">₹120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">3&Roses Tea</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">100</span>
+                                <span class="oldprice">₹110</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="showcasewrapper">
+                    <h3 class="sectiontitle">Top Selling</h3>
+
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">MAGGI</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹250</span>
+                                <span class="oldprice">₹280</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">MAGGI</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹100</span>
+                                <span class="oldprice">₹120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">3&Roses Tea</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">100</span>
+                                <span class="oldprice">₹110</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="showcasewrapper">
+                    <h3 class="sectiontitle">Trendy</h3>
+
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">Red Label Tea </h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹250</span>
+                                <span class="oldprice">₹280</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">Namkeen Design</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">₹100</span>
+                                <span class="oldprice">₹120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcaseitem">
+                        <a href="details.html" class="showcaseimgbox">
+                            <img src="assests/img/topproduct1.jpg" alt="" class="imgshowcase">
+                        </a>
+
+                        <div class="showcasecontent">
+                            <a href="details.html">
+                                <h4 class="showcasetitle">3&Roses Tea</h4>
+                            </a>
+                            <div class="showcaseprice flex">
+                                <span class="newprice">100</span>
+                                <span class="oldprice">₹110</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-----------------SHOWCASE END------------------------>
+    </main>
+    <!-----------------NEWSLETTTER START------------------------>
+    <section class="newsletter section homenewsletter">
+        <div class="newslettercontainer flex">
+            <h3 class="newslettertitle flex">
+                <img src="assests/img/envelope.svg" alt="" class="newslettericon">
+                Sign up to Newsletter
+            </h3>
+
+
+            <p class="newsletterdescription">....and recieve $25coupon for first shopping.</p>
+            <form action="" class="newsletterform">
+                <input type="text" placeholder="Enter your email " class="newsletterinput">
+                <button type="submit" class="newsletterbtn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-----------------NEWSLETTTER END------------------------>
+    <!-----------------main js-->
+
+
+    <!-----------------FOOTER SECTION START------------------------>
+    <footer class="footercontainer">
+        <div class="footercontainer grid">
+            <div class="footercontent1">
+                <a href="index.html" class="footerlogo">
+                    <img src="assests/img/logo.png" alt="" class="footerlogoimg">
+                </a>
+                <h4 class="footersubtitle">Contact</h4>
+                <p class="footerdescription"><span>Address: </span>Kamuthiroad,veeracholan</p>
+                <p class="footerdescription"><span>Phone: </span>9655931689</p>
+                <p class="footerdescription"><span>Hours: </span>6AM-10PM,</p>
+                <div class="footersocial">
+                    <h4 class="footersubtitle">Follow Me</h4>
+                    <div class="footersocaillinks flex">
+                        <a href="">
+                            <img src="assests/img/facebook.svg" alt="" class="footersocialicon">
+                        </a>
+                        <a href="">
+                            <img src="assests/img/instagram.svg" alt="" class="footersocialicon">
+                        </a>
+                        <a href="">
+                            <img src="assests/img/whatsapp.svg" alt="" class="footersocialicon">
+                        </a>
+                        <a href="">
+                            <img src="assests/img/twitter-alt-circle.svg" alt="" class="footersocialicon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footercontent">
+                <h3 class="footertitle">Address</h3>
+                <ul class="footerlinks">
+                    <li><a href="" class="footerlink">Aboutus</a></li>
+                    <li><a href="" class="footerlink">Deliver Information</a></li>
+                    <li><a href="" class="footerlink">Privacy Policy</a></li>
+                    <li><a href="" class="footerlink">Terms & Conditions</a></li>
+                    <li><a href="" class="footerlink">Contact us</a></li>
+                    <li><a href="" class="footerlink">Support center</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footercontent">
+                <h3 class="footertitle">My Account</h3>
+                <ul class="footerlinks">
+                    <li><a href="" class="footerlink">Sign In</a></li>
+                    <li><a href="" class="footerlink">View Cart</a></li>
+                    <li><a href="" class="footerlink">My Wishlist</a></li>
+                    <li><a href="" class="footerlink">Track My Order </a></li>
+                    <li><a href="" class="footerlink">Help</a></li>
+                    <li><a href="" class="footerlink">Order</a></li>
+                </ul>
+            </div>
+
+            <div class="footercontent">
+                <h3 class="footertitle">Secured Payemnt Gateways</h3>
+                <img src="assests/img/payementimg.png" alt="" class="payementimg">
+            </div>
+        </div>
+        <div class="footerbottom">
+            <p class="copyright">@copy; 2024 KVSSTORE. All rights reserved</p>
+            <span class="designer">Designed By Surya V</span>
+        </div>
+    </footer>
+    <!-----------------FOOTER SECTION  END------------------------>
+
+
+
+
+
+
+    <script src="assests/js/app.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <!--------------FLAT ICON-------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/font/flaticon.css">
+    <!--------------SWIPER CSS-------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!--------------CSS-------------------------->
+    <link rel="stylesheet" href="assests/style/style.css">
+    <!--------------fontawasome-------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!--------------bootstarp-------------------------->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!--------------HEADER-------------------------->
+    <header class="header">
+        <div class="header__top">
+            <div class="header__container ">
+                <div class="header__contact">
+                    <span>(+91)-9655931689</span>
+
+                    <span>our location</span>
+                </div>
+                <p class="header__alert-news">Super Value Deals -Save more coupons</p>
+
+                <a href="login-register.html" class="header__top-action">Log In/Sign Up</a>
+            </div>
+        </div>
+
+
+        <nav class="nav">
+            <a href="index.html" class="navlogo">
+                <img src="assests/img/logo.png" alt="" class="navlogoimg">
+            </a>
+            <div class="navmenu" id="navmenu">
+                <ul class="navlist">
+                    <li class="navitem">
+                        <a href="/index.html" class="navlink">HOME</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="shop.html" class="navlink">Shop</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="accounts.html" class="navlink">My Accounts</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="compare.html" class="navlink">Compare</a>
+                    </li>
+                    <li class="navitem">
+                        <a href="login-register.html" class="navlink">Login</a>
+                    </li>
+                </ul>
+
+                <div class="headersearch">
+                    <input type="text" placeholder="search for products.." class="forminput">
+                    <button class="searchbtn">
+                        <img src="/assests/img/bx-search.svg" alt="">
+                    </button>
+                </div>
+            </div>
+            <div class="headeruseraction">
+                <a href="wishlist.html" class="headeractionbtn">
+                    <img src="/assests/img/bx-heart.svg" alt="">
+                    <span class="count">3</span>
+                </a>
+                <a href="cart.html" class="headeractionbtn">
+                    <img src="/assests/img/bx-cart-add.svg" alt="">
+                    <span class="count">3</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!--------------HEADER  END-------------------------->
+    <!----------------BREADCRUMB START---------------->
+    <section class="breadcrumb">
+        <ul class="breadcrumblist flex container">
+            <li><a href="index.html" class="breadcrumblink">Home</a></li>
+            <li><span class="breadcrumblink">>></span></li>
+            <li><span class="breadcrumblink">Grocery</span></li>
+            <li><span class="breadcrumblink">>></span></li>
+            <li><span class="breadcrumblink">Haldiram's Moong Dal</span></li>
+        </ul>
+    </section>
+    <!----------------BREADCRUMB END---------------->
+
+    <!----------------MAIN START---------------->
+    <main class="main"> 
+        <!---------------DETAILS------------------------->
+        <section class="detailsection--lg">
+            <div class="detailscontainer container grid">
+                <div class="detailsgroup">
+                  <!-- Main Image -->
+                  <img src="assests/img/snacks.webp" alt="Main Image" class="details-img">
+              
+                  <div class="details__small-image grid">
+                    <!-- Thumbnail Images -->
+                    <img src="assests/img/snacks.webp" alt="Small Image 1" class="detailssmallimg">
+                    <img src="assests/img/snacks1.webp" alt="Small Image 2" class="detailssmallimg">
+                    <img src="assests/img/snacks.webp" alt="Small Image 3" class="detailssmallimg">
+                  </div>
+                </div>
+              
+              
+            
+                <div class="detailsgroup">
+                    <h3 class="detailstitle">Moong Dal</h3>
+                    <p class="detailsbrand">Brands: <span>Haldiram's</span></p>
+                    <div class="detailsprice flex ">
+                        <span class="newprice">$50</span>
+                        <span class="oldprice">$100</span>
+                        <span class="saveprice">10% Off</span>
+                    </div>
+                    <p class="shortdescription">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque,
+                        sequi.
+
+                    </p>
+                    <ul class="productlist">
+                        <li class="listitem flex">
+                            <i class="fa-solid fa-crown"></i>1 month warranty
+                        </li>
+                        <li class="listitem flex">
+                            <i class="fa-solid fa-refresh"></i>Return policy
+                        </li>
+                        <li class="listitem flex">
+                            <i class="fa-regular fa-credit-card"></i>Cash on Delivery available
+                        </li>
+                    </ul>
+                 
+
+
+                    <div class="detailsrupees flex">
+                        <span class="detailsrupee-title">RS:</span> 
+                        <ul class="detailslist">
+                           <li>
+                              <a href="#" class="rupeelink rupee-active">50</a>
+                           </li>
+                          
+                           <li>
+                              <a href="#" class="rupeelink rupee">20</a>
+                           </li>
+                          
+                           <li>
+                              <a href="#" class="rupeelink rupee">10</a>
+                           </li>
+                          
+                           <li>
+                              <a href="#" class="rupeelink rupee">5</a>
+                           </li>
+                             </ul> 
+                      </div>
+
+
+                      <div class="detailaction"> 
+                        <input type="number" class="quantity" value="3"/>
+                        <a href="" class="btn  btnsm" >Add to Cart </a>
+                        <a href="" class="detailactionbtn" > 
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                      </div>
+                      <ul class="detailmeta">
+                        <li class="metalist flex"><span>Haldiram's</span> Moong Dal</li>
+                        <li class="metalist flex"><span>Tags:</span>Moongdal,Peanuts</li>
+                        <li class="metalist flex"><span>Avilabality:</span>10 Items In Stock</li>
+                      </ul>
+                </div>
+            </div>
+        </section>
+
+         <!---------------DETAILSTAB------------------------->
+         <section class="detailstabcontainer">
+            <!-- Tab headers -->
+            <div class="detailstab">
+                <span class="detailtab active-tab" data-target="#info">Additional Info</span>
+                <span class="detailtab" data-target="#reviews">Reviews(3)</span>
+            </div>
+    
+            <!-- Tab contents -->
+            <div class="detailstabcontent active-tab" content id="info">
+                <table class="tabelinfo">
+                    <tr>
+                        <th>Product Name</th>
+                        <td>Moong Dal (Yellow Lentils) or Split Moong Dal</td>
+                    </tr>
+                    <tr>
+                        <th>Product Description</th>
+                        <td>Rich in protein, fiber, and essential vitamins and minerals</td>
+                    </tr>
+                    <tr>
+                        <th>Net Weight</th>
+                        <td>500g, 1kg, 2kg</td>
+                    </tr>
+                    <tr>
+                        <th>Type</th>
+                        <td>Split and dehusked, Whole (Green Moong)</td>
+                    </tr>
+                    <tr>
+                        <th>Calories</th>
+                        <td>347 kcal</td>
+                    </tr>
+                    <tr>
+                        <th>Protein</th>
+                        <td>24g</td>
+                    </tr>
+                    <tr>
+                        <th>Carbohydrates</th>
+                        <td>63g</td>
+                    </tr>
+                    <tr>
+                        <th>Fat</th>
+                        <td>1.2g</td>
+                    </tr>
+                    <tr>
+                        <th>Iron</th>
+                        <td>3.6mg</td>
+                    </tr>
+                    <tr>
+                        <th>Calcium</th>
+                        <td>132mg</td>
+                    </tr>
+                    <tr>
+                        <th>Vitamins</th>
+                        <td>Vitamin A, Vitamin B6</td>
+                    </tr>
+                    <tr>
+                        <th>Price & Discounts</th>
+                        <td>Buy 1kg, get 200g free</td>
+                    </tr>
+                    <tr>
+                        <th>Storage Instructions</th>
+                        <td>Store in a cool, dry place, away from direct sunlight</td>
+                    </tr>
+                </table>
+            </div>
+    
+            <div class="detailstabcontent" content  id="reviews">
+                <div class="reviewscontainer">
+                    <div class="reviewsingle">
+                        <div>
+                            <img src="assests/img/review1.jpg" alt="" class="reviewimg">
+                            <h4 class="reviewtitle">jackyjhan</h4>
+                        </div>
+                        <div class="reviewdata">
+                            <div class="reviewrating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                            <p class="reviewdescription">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque, voluptate.</p>
+                            <span class="reviewdate">21/10/2024 at 5.10</span>
+                        </div>
+                    </div>
+                    <div class="reviewsingle">
+                        <div>
+                            <img src="assests/img/review3jpg.jpg" alt="" class="reviewimg">
+                            <h4 class="reviewtitle">Tina</h4>
+                        </div>
+                        <div class="reviewdata">
+                            <div class="reviewrating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                            <p class="reviewdescription">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque, voluptate.</p>
+                            <span class="reviewdate">11/10/2024 at 1.10</span>
+                        </div>
+                    </div>
+    
+                    <div class="reviewsingle">
+                        <div>
+                            <img src="assests/img/review2.jpg" alt="" class="reviewimg">
+                            <h4 class="reviewtitle"> Jhan</h4>
+                        </div>
+                        <div class="reviewdata">
+                            <div class="reviewrating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                            </div>
+                            <p class="reviewdescription">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque, voluptate.</p>
+                            <span class="reviewdate">1/10/2024 at 2.10</span>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="reviewform">
+                    <h4 class="reviewformtitle">Add a review</h4>
+                    <div class="rateproduct">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <form action="" class="form grid">
+                        <textarea class="forminput textarea" placeholder="Write Comment"></textarea>
+                        <div class="formgroup grid">
+                            <input type="text" placeholder="Name" class="forminput" />
+                            <input type="email" placeholder="Email" class="forminput" />
+                        </div>
+                        <div class="formbtn">
+                            <button class="btn">Submit Review</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+        <!-----------------------PRODUCTS---------------------------------->
+        <section class="products container section--lg">
+            <h3 class="sectiontitle"><span>Related</span>Products</h3>
+
+            <div class="productcontainer ">
+                <div class="productitem">
+                    <div class="productbanner">
+                        <a href="details.html" class="productimage">
+                            <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                            <img src="assests/img/snacks.webp " alt="Product Image Hover"
+                                class="productimghover">
+                        </a>
+                        <div class="productaction">
+                            <a href="#" class="actionbtn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Compare">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productbadge light-pink">Hot</div>
+
+                    <div class="productcontent">
+                        <span class="productcategory">Snacks</span>
+                        <a href="details.html" class="href">
+                            <h3 class="productdetail">Haldiram's Moong Dal</h3>
+                        </a>
+                        <div class="productrating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="productprice">
+                            <span class="newprice">$25</span>
+                            <span class="oldprice">$30</span>
+                        </div>
+                        <a href="#" class="actionbtn  cartbtn" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="productitem">
+                    <div class="productbanner">
+                        <a href="details.html" class="productimage">
+                            <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                            <img src="assests/img/snacks1.webp" alt="Product Image Hover"
+                                class="productimghover">
+                        </a>
+                        <div class="productaction">
+                            <a href="#" class="actionbtn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Compare">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productbadge light-green">New</div>
+                    <div class="productcontent">
+                        <span class="productcategory">Snacks</span>
+                        <a href="details.html" class="href">
+                            <h3 class="productdetail">Haldiram's Bhujia</h3>
+                        </a>
+                        <div class="productrating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="productprice">
+                            <span class="newprice">$20</span>
+                            <span class="oldprice">$25</span>
+                        </div>
+                        <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="productitem">
+                    <div class="productbanner">
+                        <a href="details.html" class="productimage">
+                            <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                            <img src="assests/img/snacks.webp" alt="Product Image Hover"
+                                class="productimghover">
+                        </a>
+                        <div class="productaction">
+                            <a href="#" class="actionbtn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Compare">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productbadge light-green">New</div>
+                    <div class="productcontent">
+                        <span class="productcategory">Snacks</span>
+                        <a href="details.html" class="href">
+                            <h3 class="productdetail">Haldiram's Bhujia</h3>
+                        </a>
+                        <div class="productrating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="productprice">
+                            <span class="newprice">$20</span>
+                            <span class="oldprice">$25</span>
+                        </div>
+                        <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="productitem">
+                    <div class="productbanner">
+                        <a href="details.html" class="productimage">
+                            <img src="assests/img/bg1.jpg" alt="Product Image" class="productimgdefault">
+                            <img src="assests/img/bg1.jpg" alt="Product Image Hover" class="productimghover">
+                        </a>
+                        <div class="productaction">
+                            <a href="#" class="actionbtn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Add To Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </a>
+                            <a href="#" class="actionbtn" aria-label="Compare">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="productbadge light-green">New</div>
+                    <div class="productcontent">
+                        <span class="productcategory">Snacks</span>
+                        <a href="details.html" class="href">
+                            <h3 class="productdetail">Haldiram's Bhujia</h3>
+                        </a>
+                        <div class="productrating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="productprice">
+                            <span class="newprice">$20</span>
+                            <span class="oldprice">$25</span>
+                        </div>
+                        <a href="#" class="actionbtn cartbtn" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+         <!--------------mainend---------------->
+
+
+
+
+    <!-----------------NEWSLETTTER START------------------------>
+    <section class="newsletter section homenewsletter">
+        <div class="newslettercontainer flex">
+            <h3 class="newslettertitle flex">
+                <img src="assests/img/envelope.svg" alt="" class="newslettericon">
+                Sign up to Newsletter
+            </h3>
+
+
+            <p class="newsletterdescription">....and recieve $25coupon for first shopping.</p>
+            <form action="" class="newsletterform">
+                <input type="text" placeholder="Enter your email " class="newsletterinput">
+                <button type="submit" class="newsletterbtn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    <!-----------------NEWSLETTTER END------------------------>
+
+
+    <!-----------------FOOTER SECTION START------------------------>
+    <footer class="footercontainer">
+        <div class="footercontainer grid">
+            <div class="footercontent1">
+                <a href="index.html" class="footerlogo">
+                    <img src="assests/img/logo.png" alt="" class="footerlogoimg">
+                </a>
+                <h4 class="footersubtitle">Contact</h4>
+                <p class="footerdescription"><span>Address: </span>Kamuthiroad,veeracholan</p>
+                <p class="footerdescription"><span>Phone: </span>9655931689</p>
+                <p class="footerdescription"><span>Hours: </span>6AM-10PM,</p>
+                <div class="footersocial">
+                    <h4 class="footersubtitle">Follow Me</h4>
+                    <div class="footersocaillinks flex">
+                        <a href="">
+                            <img src="assests/img/facebook.svg" alt="" class="footersocialicon">
+                        </a>
+                        <a href="">
+                            <img src="assests/img/instagram.svg" alt="" class="footersocialicon">
+                        </a>
+                        <a href="">
+                            <img src="assests/img/whatsapp.svg" alt="" class="footersocialicon">
+                        </a>
+                        <a href="">
+                            <img src="assests/img/twitter-alt-circle.svg" alt="" class="footersocialicon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footercontent">
+                <h3 class="footertitle">Address</h3>
+                <ul class="footerlinks">
+                    <li><a href="" class="footerlink">Aboutus</a></li>
+                    <li><a href="" class="footerlink">Deliver Information</a></li>
+                    <li><a href="" class="footerlink">Privacy Policy</a></li>
+                    <li><a href="" class="footerlink">Terms & Conditions</a></li>
+                    <li><a href="" class="footerlink">Contact us</a></li>
+                    <li><a href="" class="footerlink">Support center</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footercontent">
+                <h3 class="footertitle">My Account</h3>
+                <ul class="footerlinks">
+                    <li><a href="" class="footerlink">Sign In</a></li>
+                    <li><a href="" class="footerlink">View Cart</a></li>
+                    <li><a href="" class="footerlink">My Wishlist</a></li>
+                    <li><a href="" class="footerlink">Track My Order </a></li>
+                    <li><a href="" class="footerlink">Help</a></li>
+                    <li><a href="" class="footerlink">Order</a></li>
+                </ul>
+            </div>
+
+            <div class="footercontent">
+                <h3 class="footertitle">Secured Payemnt Gateways</h3>
+                <img src="assests/img/payementimg.png" alt="" class="payementimg">
+            </div>
+        </div>
+        <div class="footerbottom">
+            <p class="copyright">@copy; 2024 KVSSTORE. All rights reserved</p>
+            <span class="designer">Designed By Surya V</span>
+        </div>
+    </footer>
+    <!-----------------FOOTER SECTION  END------------------------>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="assests/js/app.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
